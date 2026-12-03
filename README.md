@@ -4,10 +4,13 @@
 
 **Modern, Responsive Multi-Page Admin & Dashboard HTML Template**
 
+[![Live Demo](https://img.shields.io/badge/Live_Preview-openadmin-0AB39C?style=for-the-badge&logo=githubpages&logoColor=white)](https://shadin403.github.io/openadmin/)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Shadin403%2Fopenadmin-181717?style=for-the-badge&logo=github)](https://github.com/Shadin403/openadmin)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 [![SPA Ready](https://img.shields.io/badge/React_%2F_Vue-Ready-0AB39C?style=for-the-badge)](https://github.com/Shadin403/openadmin-skills)
+
+### [Live Preview: https://shadin403.github.io/openadmin/](https://shadin403.github.io/openadmin/)
 
 </div>
 
